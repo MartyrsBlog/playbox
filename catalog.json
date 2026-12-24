@@ -1,0 +1,243 @@
+{
+  "name": "PlayBox",
+  "site": "https://martyrsblog.github.io/playbox/",
+  "repo": "MartyrsBlog/playbox",
+  "releasesURL": "https://github.com/MartyrsBlog/playbox/releases",
+  "generatedAt": "2026-12-24T21:48:55Z",
+  "ios": {
+    "version": "1.5.2",
+    "build": "12",
+    "name": "PlayBox-1.5.2-12-unsigned.ipa",
+    "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-unsigned.ipa",
+    "size": 10815183,
+    "sha256": "3c10f5e9e1c6ed8c7ae688b34b3d6fc6388eb99693cce7b473d9c1374543933f",
+    "date": "2026-12-24T21:48:55Z",
+    "notes": "修复已知问题",
+    "minOSVersion": "15.0",
+    "tag": "v1.5.2",
+    "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.5.2",
+    "history": [
+      {
+        "version": "1.5.2",
+        "build": "12",
+        "name": "PlayBox-1.5.2-12-unsigned.ipa",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-unsigned.ipa",
+        "size": 10815183,
+        "sha256": "3c10f5e9e1c6ed8c7ae688b34b3d6fc6388eb99693cce7b473d9c1374543933f",
+        "date": "2026-12-24T21:48:55Z",
+        "notes": "修复已知问题",
+        "minOSVersion": "15.0",
+        "tag": "v1.5.2",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.5.2"
+      },
+      {
+        "version": "1.5.1",
+        "build": "11",
+        "name": "PlayBox-1.5.1-11-unsigned.ipa",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.1/PlayBox-1.5.1-11-unsigned.ipa",
+        "size": 10814718,
+        "sha256": "466ad5749b22b3e2579b5b2d665e8d1d9aee094f34fb9fc17f30404a4631a47b",
+        "date": "2026-12-24T21:18:34Z",
+        "notes": "修复已知问题",
+        "tag": "v1.5.1",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.5.1",
+        "minOSVersion": "15.0"
+      },
+      {
+        "version": "1.5.0",
+        "build": "10",
+        "name": "PlayBox-1.5.0-10-unsigned.ipa",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.0/PlayBox-1.5.0-10-unsigned.ipa",
+        "size": 10739733,
+        "sha256": "8056259e7e87124b328018a370ab62600035cb221bc0d3a4eb973d2feab81ce8",
+        "date": "2026-12-24T16:08:35Z",
+        "notes": "修复已知问题",
+        "tag": "v1.5.0",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.5.0",
+        "minOSVersion": "15.0"
+      },
+      {
+        "version": "1.4.0",
+        "build": "9",
+        "name": "PlayBox-1.4.0-9-unsigned.ipa",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.4.0/PlayBox-1.4.0-9-unsigned.ipa",
+        "size": 11777485,
+        "sha256": "43ece1a5099771deef2f9ab1da35d7ca4890f3f263c0fe27a52c5aef87a3649f",
+        "date": "2026-12-23T19:35:30Z",
+        "notes": "修复已知问题",
+        "tag": "v1.4.0",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.4.0",
+        "minOSVersion": "15.0"
+      },
+      {
+        "version": "1.3.0",
+        "build": "8",
+        "name": "PlayBox-1.3.0-8-unsigned.ipa",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.3.0/PlayBox-1.3.0-8-unsigned.ipa",
+        "size": 11757372,
+        "sha256": "89b1671ff95e4fe2d1f6da363b706987a9d374ecb6617172bd0b25fa97c8cfeb",
+        "date": "2026-12-23T17:44:18Z",
+        "notes": "修复已知问题",
+        "tag": "v1.3.0",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.3.0",
+        "minOSVersion": "15.0"
+      },
+      {
+        "version": "1.2.1",
+        "build": "7",
+        "name": "PlayBox-1.2.1-7-unsigned.ipa",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.2.1/PlayBox-1.2.1-7-unsigned.ipa",
+        "size": 11033819,
+        "sha256": "419287791e37b93b57c65879e458eeffd41856cd7c2b2ae9eb3fc9888ec583fc",
+        "date": "2026-12-22T16:02:29Z",
+        "notes": "修复已知问题",
+        "tag": "v1.2.1",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.2.1",
+        "minOSVersion": "15.0"
+      },
+      {
+        "version": "1.2.0",
+        "build": "6",
+        "name": "PlayBox-1.2.0-6-unsigned.ipa",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.2.0/PlayBox-1.2.0-6-unsigned.ipa",
+        "size": 10720166,
+        "sha256": "434ff499bb1b09df46e1a29c6e6a971e090a881b57d704e582dd4f62e75d55df",
+        "date": "2026-12-22T07:16:54Z",
+        "notes": "修复已知问题",
+        "tag": "v1.2.0",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.2.0",
+        "minOSVersion": "15.0"
+      }
+    ]
+  },
+  "android": {
+    "version": "1.5.2",
+    "build": "12",
+    "name": "PlayBox-1.5.2-12-android.apk",
+    "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-android.apk",
+    "size": 11571927,
+    "sha256": "a5fbcf5f496e60d8656133545fae54652f8b257fe37eca1af50ce90a45ff98d4",
+    "date": "2026-12-24T21:48:55Z",
+    "notes": "修复已知问题",
+    "packageId": "com.blmay.playbox",
+    "minSdk": "24",
+    "tag": "v1.5.2",
+    "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.5.2",
+    "variants": {
+      "arm64-v8a": {
+        "name": "PlayBox-1.5.2-12-android.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-android.apk",
+        "size": 11571927,
+        "sha256": "a5fbcf5f496e60d8656133545fae54652f8b257fe37eca1af50ce90a45ff98d4"
+      },
+      "armeabi-v7a": {
+        "name": "PlayBox-1.5.2-12-android-armv7.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-android-armv7.apk",
+        "size": 11302703,
+        "sha256": "55caa058c3887a1ccef2071970c049f89352e011136b0bdb9ae20ddbaf1df393"
+      }
+    },
+    "history": [
+      {
+        "version": "1.5.2",
+        "build": "12",
+        "name": "PlayBox-1.5.2-12-android.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-android.apk",
+        "size": 11571927,
+        "sha256": "a5fbcf5f496e60d8656133545fae54652f8b257fe37eca1af50ce90a45ff98d4",
+        "date": "2026-12-24T21:48:55Z",
+        "notes": "修复已知问题",
+        "packageId": "com.blmay.playbox",
+        "minSdk": "24",
+        "tag": "v1.5.2",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.5.2",
+        "variants": {
+          "arm64-v8a": {
+            "name": "PlayBox-1.5.2-12-android.apk",
+            "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-android.apk",
+            "size": 11571927,
+            "sha256": "a5fbcf5f496e60d8656133545fae54652f8b257fe37eca1af50ce90a45ff98d4"
+          },
+          "armeabi-v7a": {
+            "name": "PlayBox-1.5.2-12-android-armv7.apk",
+            "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-android-armv7.apk",
+            "size": 11302703,
+            "sha256": "55caa058c3887a1ccef2071970c049f89352e011136b0bdb9ae20ddbaf1df393"
+          }
+        }
+      },
+      {
+        "version": "1.5.1",
+        "build": "11",
+        "name": "PlayBox-1.5.1-11-android.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.1/PlayBox-1.5.1-11-android.apk",
+        "size": 11571159,
+        "sha256": "902b08abf1c64f08ce2157d8964e191569729e027243419122881e2dc3260de1",
+        "date": "2026-12-24T21:18:34Z",
+        "notes": "修复已知问题",
+        "tag": "v1.5.1",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.5.1"
+      },
+      {
+        "version": "1.5.0",
+        "build": "10",
+        "name": "PlayBox-1.5.0-10-android.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.0/PlayBox-1.5.0-10-android.apk",
+        "size": 11497391,
+        "sha256": "0e1202fad8b152643e4b3a842466db395f5321324504ce0baf65a9ead03eec67",
+        "date": "2026-12-24T16:08:35Z",
+        "notes": "修复已知问题",
+        "tag": "v1.5.0",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.5.0"
+      },
+      {
+        "version": "1.4.0",
+        "build": "9",
+        "name": "PlayBox-1.4.0-9-android.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.4.0/PlayBox-1.4.0-9-android.apk",
+        "size": 12811397,
+        "sha256": "069f536a2faf62dca836163d8f5e287a903e3e4d4baba3d4458ebf09b930d107",
+        "date": "2026-12-23T19:35:30Z",
+        "notes": "修复已知问题",
+        "tag": "v1.4.0",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.4.0"
+      },
+      {
+        "version": "1.3.0",
+        "build": "8",
+        "name": "PlayBox-1.3.0-8-android.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.3.0/PlayBox-1.3.0-8-android.apk",
+        "size": 12790057,
+        "sha256": "09aeb93c716cc7f516c558ad04263382ab586747b9d00dfaa88bdc36731ec393",
+        "date": "2026-12-23T17:44:18Z",
+        "notes": "修复已知问题",
+        "tag": "v1.3.0",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.3.0"
+      },
+      {
+        "version": "1.2.1",
+        "build": "7",
+        "name": "PlayBox-1.2.1-7-android.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.2.1/PlayBox-1.2.1-7-android.apk",
+        "size": 11750495,
+        "sha256": "eea8882f35fa81433d394b35e46fb0c52dc8d1045b107ef2409027ef35ca6033",
+        "date": "2026-12-22T16:02:29Z",
+        "notes": "修复已知问题",
+        "tag": "v1.2.1",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.2.1"
+      },
+      {
+        "version": "1.2.0",
+        "build": "6",
+        "name": "PlayBox-1.2.0-6-android.apk",
+        "url": "https://github.com/MartyrsBlog/playbox/releases/download/v1.2.0/PlayBox-1.2.0-6-android.apk",
+        "size": 63339521,
+        "sha256": "127a7f39e1e979a34677e784a6f85388669767173047d6028e78ff1b07d16fa2",
+        "date": "2026-12-22T07:16:54Z",
+        "notes": "修复已知问题",
+        "tag": "v1.2.0",
+        "releaseURL": "https://github.com/MartyrsBlog/playbox/releases/tag/v1.2.0"
+      }
+    ]
+  }
+}

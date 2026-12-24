@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#0b0d12">
+<title>PlayBox · 安装</title>
+<meta name="description" content="PlayBox 安装页：iOS 用 LCSign 导入未签名 IPA 或添加 AltStore / SideStore 订阅源；Android 下载最新 APK。">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { --bg:#0b0d12; --card:rgba(255,255,255,.055); --line:rgba(255,255,255,.12); --text:#f5f7fb; --muted:rgba(245,247,251,.62); --accent:#4da3ff; --accent2:#8b5cf6; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:radial-gradient(120% 60% at 50% 0%,#162033 0%,var(--bg) 58%); color:var(--text); font:16px/1.55 -apple-system,BlinkMacSystemFont,"PingFang SC","Helvetica Neue",sans-serif; }
+  main { max-width:540px; margin:0 auto; padding:calc(env(safe-area-inset-top) + 36px) 20px calc(env(safe-area-inset-bottom) + 40px); }
+  header { text-align:center; }
+  .icon { width:108px; height:108px; border-radius:24px; box-shadow:0 14px 34px rgba(0,0,0,.55); }
+  h1 { margin:18px 0 2px; font-size:30px; font-weight:800; }
+  h1 span { color:var(--accent); }
+  .tag { margin:0; color:var(--muted); }
+  .version { margin:10px 0 0; font-size:14px; color:var(--muted); }
+  h2 { margin:34px 0 10px; font-size:15px; font-weight:700; color:var(--muted); }
+  h3 { margin:18px 0 8px; font-size:14px; font-weight:600; }
+  .btn { display:block; width:100%; padding:14px 16px; margin:0 0 10px; border-radius:14px; border:1px solid var(--line); background:var(--card); color:var(--text); font:inherit; font-weight:600; text-align:center; text-decoration:none; cursor:pointer; }
+  .btn.primary { background:linear-gradient(135deg,var(--accent),var(--accent2)); color:#fff; border-color:transparent; }
+  .meta { margin:2px 0 8px; font-size:12.5px; color:var(--muted); }
+  .url { margin:8px 0 10px; padding:10px 12px; border:1px solid var(--line); border-radius:12px; background:var(--card); font:12px/1.5 ui-monospace,Menlo,monospace; word-break:break-all; color:var(--muted); }
+  p,li { color:var(--muted); font-size:14px; }
+  p a { color:var(--text); }
+  .notice { padding:12px 14px; margin:4px 0 10px; border:1px dashed var(--line); border-radius:12px; color:var(--muted); font-size:13px; }
+  details { margin-top:14px; }
+  summary { cursor:pointer; color:var(--muted); font-size:14px; }
+  .history { margin:8px 0 0; padding:0; list-style:none; }
+  .history li { margin:0 0 12px; padding:10px 12px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+  .history b { color:var(--text); }
+  .history span { display:block; margin-top:5px; white-space:pre-line; font-size:12.5px; }
+  footer { margin-top:36px; text-align:center; font-size:13px; color:var(--muted); }
+  footer a { color:var(--text); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="icon" src="icon.png" alt="PlayBox" width="108" height="108">
+    <h1>Play<span>Box</span></h1>
+    <p class="tag">多源浏览与视频播放 · Android / iOS</p>
+    <p class="version" id="version">读取最新版本中…</p>
+  </header>
+
+  <h2>iOS 安装</h2>
+  <div id="ios-block">
+    <a class="btn primary" id="ios-lcsign" href="#">用 LCSign 导入</a>
+    <a class="btn" id="ios-ipa" href="#">下载未签名 IPA（自己签名）</a>
+    <p class="meta" id="ios-meta"></p>
+    <p>安装包是未签名的，需要自签：推荐 <a href="https://www.sign.lc" target="_blank" rel="noopener">LCSign</a>，也可以用 SideStore / AltStore / Feather / LiveContainer。点「用 LCSign 导入」前请先装好 LCSign。</p>
+    <h3>侧载商店订阅源</h3>
+    <a class="btn" id="altdirect" href="#" target="_blank" rel="noopener">添加订阅源（SideStore / AltStore）</a>
+    <div class="url" id="source-url">读取中…</div>
+    <button class="btn" id="copy" type="button">复制订阅地址</button>
+    <div class="url" id="lcsign-url">读取中…</div>
+    <button class="btn" id="copy-lcsign" type="button">复制轻松签 / 全能签源</button>
+    <details>
+      <summary>iOS 版本记录</summary>
+      <ul class="history" id="ios-history"><li>读取中…</li></ul>
+    </details>
+  </div>
+  <div class="notice" id="ios-empty" style="display:none">iOS 安装包还未发布，等待 macOS CI 构建后会自动出现在这里。</div>
+
+  <h2>Android 安装</h2>
+  <div id="android-block">
+    <a class="btn primary" id="android-apk" href="#">下载 APK（最新版）</a>
+    <a class="btn" id="android-release" href="#" target="_blank" rel="noopener">GitHub Releases 更新记录</a>
+    <p class="meta" id="android-meta"></p>
+    <p>Android 版本通过 GitHub Releases 发布，下载最新 APK 直接覆盖安装即可；有新版本时本页和 Releases 会同步更新。</p>
+    <details>
+      <summary>Android 版本记录</summary>
+      <ul class="history" id="android-history"><li>读取中…</li></ul>
+    </details>
+  </div>
+  <div class="notice" id="android-empty" style="display:none">Android 安装包还未发布。</div>
+
+  <footer>
+    <p><a id="repo-link" href="#" target="_blank" rel="noopener">GitHub 仓库</a> · 安装包由 GitHub Actions 自动构建发布</p>
+    <p>本页只提供安装入口，不含源码。</p>
+    <p>本项目及所有安装包仅用于技术研究与学习交流，禁止在中国境内使用、下载、安装、运行或传播。</p>
+  </footer>
+</main>
+<script>
+(function () {
+  var SOURCE = new URL("altsource.json", window.location.href).href;
+  function byId(id) { return document.getElementById(id); }
+  function copyText(text, button, idleLabel) {
+    function done(ok) {
+      button.textContent = ok ? "已复制" : "复制失败，请长按地址手动复制";
+      setTimeout(function () { button.textContent = idleLabel; }, 2200);
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function () { done(true); }, function () { done(false); });
+      return;
+    }
+    var area = document.createElement("textarea");
+    area.value = text;
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e) { ok = false; }
+    document.body.removeChild(area);
+    done(ok);
+  }
+  function formatSize(n) {
+    if (!n) return "—";
+    var mb = n / 1048576;
+    return mb >= 1 ? mb.toFixed(1) + " MB" : Math.max(1, Math.round(n / 1024)) + " KB";
+  }
+  function formatDate(raw) { return raw ? String(raw).slice(0, 10) : "—"; }
+  function fillHistory(el, items) {
+    el.textContent = "";
+    items.slice(0, 10).forEach(function (item) {
+      var li = document.createElement("li");
+      var b = document.createElement("b");
+      b.textContent = item.version + "（build " + item.build + "）· " + formatDate(item.date);
+      li.appendChild(b);
+      if (item.notes) {
+        var span = document.createElement("span");
+        span.textContent = item.notes;
+        li.appendChild(span);
+      }
+      el.appendChild(li);
+    });
+  }
+  fetch("catalog.json", { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error("http " + r.status); return r.json(); })
+    .then(function (catalog) {
+      var repo = catalog.repo || "MartyrsBlog/playbox";
+      byId("repo-link").href = "https://github.com/" + repo;
+      var ios = catalog.ios;
+      var android = catalog.android;
+      var parts = [];
+      if (ios) parts.push("iOS " + ios.version + " (" + ios.build + ")");
+      if (android) parts.push("Android " + android.version + " (" + android.build + ")");
+      byId("version").textContent = parts.length ? "最新版 " + parts.join(" · ") : "暂无已发布版本";
+
+      if (ios && ios.url) {
+        byId("ios-block").style.display = "";
+        byId("ios-empty").style.display = "none";
+        var scheme = "loadcontroller://import?url=" + ios.url +
+          "&name=" + encodeURIComponent(ios.name || "PlayBox.ipa") +
+          (ios.sha256 ? "&sha256=" + ios.sha256 : "");
+        byId("ios-lcsign").href = scheme;
+        byId("ios-ipa").href = ios.url;
+        byId("ios-meta").textContent = "最新版 " + ios.version + "（build " + ios.build + "）· " +
+          formatSize(ios.size) + " · " + formatDate(ios.date) + " · iOS " + (ios.minOSVersion || "15.0") + "+";
+        var srcUrl = catalog.site + "altsource.json";
+        byId("source-url").textContent = srcUrl;
+        byId("altdirect").href = "https://altdirect.app/?url=" + srcUrl;
+        var lcsignUrl = catalog.site + "lcsign.json";
+        byId("lcsign-url").textContent = lcsignUrl;
+        fillHistory(byId("ios-history"), ios.history || [ios]);
+      } else {
+        byId("ios-block").style.display = "none";
+        byId("ios-empty").style.display = "";
+      }
+
+      if (android && android.url) {
+        byId("android-block").style.display = "";
+        byId("android-empty").style.display = "none";
+        byId("android-apk").href = android.url;
+        byId("android-release").href = "https://github.com/" + repo + "/releases";
+        byId("android-meta").textContent = "最新版 " + android.version + "（build " + android.build + "）· " +
+          formatSize(android.size) + " · " + formatDate(android.date) + " · Android " + (android.minSdk || "24") + "+";
+        fillHistory(byId("android-history"), android.history || [android]);
+      } else {
+        byId("android-block").style.display = "none";
+        byId("android-empty").style.display = "";
+      }
+
+      byId("copy").addEventListener("click", function () {
+        copyText(srcUrl, this, "复制订阅地址");
+      });
+      byId("copy-lcsign").addEventListener("click", function () {
+        copyText(lcsignUrl, this, "复制轻松签 / 全能签源");
+      });
+    })
+    .catch(function () {
+      byId("version").textContent = "没读到版本信息，请刷新重试";
+      byId("ios-history").innerHTML = "<li>读取失败</li>";
+      byId("android-history").innerHTML = "<li>读取失败</li>";
+    });
+})();
+</script>
+</body>
+</html>

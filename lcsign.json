@@ -1,0 +1,23 @@
+{
+  "name": "PlayBox",
+  "identifier": "com.blmay.playbox.lcsign",
+  "sourceURL": "https://martyrsblog.github.io/playbox/lcsign.json",
+  "iconURL": "https://martyrsblog.github.io/playbox/source-icon.png",
+  "apps": [
+    {
+      "name": "PlayBox",
+      "bundleIdentifier": "com.blmay.playbox",
+      "developerName": "MartyrsBlog",
+      "version": "1.5.2",
+      "versionDate": "2026-12-24T21:48:55Z",
+      "versionDescription": "修复已知问题",
+      "downloadURL": "https://github.com/MartyrsBlog/playbox/releases/download/v1.5.2/PlayBox-1.5.2-12-unsigned.ipa",
+      "localizedDescription": "PlayBox 支持多源浏览、搜索、收藏、播放器、青少年模式等。安装包为未签名 IPA，需要自签后安装。",
+      "iconURL": "https://martyrsblog.github.io/playbox/source-icon.png",
+      "tintColor": "0A84FF",
+      "isLanZouCloud": 0,
+      "size": 10815183,
+      "type": 1
+    }
+  ]
+}
